@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vedic Math Trainer</title>
+  <link rel="icon" type="image/png" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhF7EXLo5642_tDzXA0nynJwdzN38WNiu5yOxFmRMklowCEcggUlH4mcQ7HhlIFWh50YsJKxXHJHSxHY5bkRDj16tNLq8JWjv9oOS43gzKQ8g3nSKJEGjNfbv3qqP5JiXp-fFgqu1kDifjlDqaENUEe6fmQOkzZK1vjDXcrpZFXZhcEH9w9xjvkJYptDfI/s320/Vedic-maths.jpg">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧠 Vedic Mental Math Trainer</h1>
+
+    <label for="language">🌐 Language:</label>
+    <select id="language" onchange="setLanguage()">
+      <option value="en">English</option>
+      <option value="te">తెలుగు</option>
+    </select>
+
+    <label for="sutraSelect" id="sutraLabel">Choose a Sutra:</label>
+    <select id="sutraSelect">
+      <option value="nikhilam">Nikhilam (Base Method)</option>
+      <option value="urdhva">Ūrdhva Tiryagbhyām</option>
+    </select>
+
+    <button onclick="generateProblem()">🎯 New Problem</button>
+
+    <div id="problemArea" class="problem-area"></div>
+
+    <input type="number" id="userAnswer" placeholder="Your Answer" />
+    <button onclick="checkAnswer()">✅ Submit</button>
+
+    <div id="feedback" class="feedback"></div>
+    <div id="explanation" class="explanation"></div>
+
+    <div class="scoreboard">
+      <p>⏱️ Time: <span id="timer">0</span>s</p>
+      <p>✅ Score: <span id="score">0</span></p>
+    </div>
+
+    <h3>🏆 Leaderboard</h3>
+    <ul id="leaderboard"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

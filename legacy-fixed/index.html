@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vedic Math Trainer (Phase 1 Fixed Vanilla)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 id="appTitle">Vedic Mental Math Trainer</h1>
+
+    <div class="field">
+      <label for="language" id="langLabel">Language:</label>
+      <select id="language">
+        <option value="en">English</option>
+        <option value="te">తెలుగు</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="sutraSelect" id="sutraLabel">Choose a Sutra:</label>
+      <select id="sutraSelect">
+        <option value="nikhilam" id="optNikhilam">Nikhilam (Base Method)</option>
+        <option value="urdhva" id="optUrdhva">Urdhva Tiryagbhyam</option>
+      </select>
+    </div>
+
+    <button id="newProblemBtn" type="button">New Problem</button>
+
+    <div id="activeMethodBadge" class="method-badge" aria-live="polite"></div>
+    <div id="problemArea" class="problem-area" aria-live="polite">Press "New Problem" to begin</div>
+
+    <form id="answerForm" novalidate>
+      <label for="userAnswer" class="sr-only" id="answerLabel">Your Answer</label>
+      <input
+        type="text"
+        inputmode="numeric"
+        id="userAnswer"
+        placeholder="Your Answer"
+        autocomplete="off"
+      />
+      <div class="actions">
+        <button id="submitBtn" type="submit" disabled>Submit</button>
+        <button id="retryBtn" type="button" class="secondary" hidden>Retry</button>
+      </div>
+    </form>
+
+    <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+    <pre id="explanation" class="explanation"></pre>
+
+    <div class="scoreboard">
+      <p><span id="timeLabel">Time:</span> <span id="timer">0</span>s</p>
+      <p><span id="scoreLabel">Score:</span> <span id="score">0</span></p>
+    </div>
+
+    <section aria-labelledby="leaderboardHeading">
+      <h2 id="leaderboardHeading">Leaderboard (Local)</h2>
+      <ul id="leaderboard"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
