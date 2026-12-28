@@ -1,48 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Vedic Math Trainer</title>
-  <link rel="icon" type="image/png" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhF7EXLo5642_tDzXA0nynJwdzN38WNiu5yOxFmRMklowCEcggUlH4mcQ7HhlIFWh50YsJKxXHJHSxHY5bkRDj16tNLq8JWjv9oOS43gzKQ8g3nSKJEGjNfbv3qqP5JiXp-fFgqu1kDifjlDqaENUEe6fmQOkzZK1vjDXcrpZFXZhcEH9w9xjvkJYptDfI/s320/Vedic-maths.jpg">
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <div class="container">
-    <h1>🧠 Vedic Mental Math Trainer</h1>
-
-    <label for="language">🌐 Language:</label>
-    <select id="language" onchange="setLanguage()">
-      <option value="en">English</option>
-      <option value="te">తెలుగు</option>
-    </select>
-
-    <label for="sutraSelect" id="sutraLabel">Choose a Sutra:</label>
-    <select id="sutraSelect">
-      <option value="nikhilam">Nikhilam (Base Method)</option>
-      <option value="urdhva">Ūrdhva Tiryagbhyām</option>
-    </select>
-
-    <button onclick="generateProblem()">🎯 New Problem</button>
-
-    <div id="problemArea" class="problem-area"></div>
-
-    <input type="number" id="userAnswer" placeholder="Your Answer" />
-    <button onclick="checkAnswer()">✅ Submit</button>
-
-    <div id="feedback" class="feedback"></div>
-    <div id="explanation" class="explanation"></div>
-
-    <div class="scoreboard">
-      <p>⏱️ Time: <span id="timer">0</span>s</p>
-      <p>✅ Score: <span id="score">0</span></p>
-    </div>
-
-    <h3>🏆 Leaderboard</h3>
-    <ul id="leaderboard"></ul>
-  </div>
-
-  <script src="script.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Interactive Vedic Mathematics Learning Library, Step-by-Step Calculator, and Mental Math Trainer in English and Telugu."
+    />
+    <title>Vedic Math Studio — Learning & Mental Math Trainer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#F8FAFC] text-slate-900 dark:bg-[#0F172A] dark:text-slate-100 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
-

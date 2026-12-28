@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', 'Noto Sans Telugu', 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #f8fafc, #e0e7ff);
+  color: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 1rem;
+}
+
+.container {
+  background: #ffffff;
+  padding: 1.75rem;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  width: 100%;
+  max-width: 460px;
+}
+
+h1 {
+  font-size: 1.4rem;
+  margin: 0 0 1rem;
+  text-align: center;
+  color: #4338ca;
+}
+
+h2 {
+  font-size: 1.05rem;
+  margin: 1.25rem 0 0.5rem;
+}
+
+.field {
+  margin-bottom: 0.75rem;
+  text-align: left;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  font-size: 0.9rem;
+}
+
+select,
+input,
+button {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+}
+
+button {
+  background-color: #4338ca;
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+button:hover:not(:disabled) {
+  background-color: #3730a3;
+}
+
+button:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
+
+button.secondary {
+  background-color: #0d9488;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.method-badge {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #0d9488;
+  text-align: center;
+}
+
+.problem-area {
+  font-size: 1.8rem;
+  margin: 0.5rem 0 1rem;
+  font-weight: 700;
+  text-align: center;
+  min-height: 2.2rem;
+}
+
+.feedback {
+  font-weight: 700;
+  margin-top: 0.75rem;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.feedback.ok {
+  color: #0f766e;
+}
+
+.feedback.err {
+  color: #b91c1c;
+}
+
+.explanation {
+  font-family: inherit;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  margin-top: 0.75rem;
+  color: #334155;
+  background: #f1f5f9;
+  padding: 0.75rem;
+  border-radius: 8px;
+  white-space: pre-wrap;
+}
+
+.explanation:empty {
+  display: none;
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  font-weight: 600;
+}
+
+.scoreboard p {
+  margin: 0;
+}
+
+#leaderboard {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#leaderboard li {
+  padding: 0.4rem 0.6rem;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.9rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
